@@ -1,15 +1,8 @@
 import type { Metadata } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 
 const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
-  display: "swap",
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-mono",
   subsets: ["latin"],
   display: "swap",
 });
@@ -26,8 +19,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} ${jetbrainsMono.variable} antialiased bg-white text-[#222]`}>
-        <main>{children}</main>
+      <body className={`${inter.className} min-h-screen bg-white text-[#111827] antialiased`}>
+        <main className="max-w-[680px] mx-auto px-6 py-16 md:py-24 selection:bg-neutral-200">
+          {children}
+        </main>
       </body>
     </html>
   );
