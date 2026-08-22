@@ -7,8 +7,8 @@ export default $config({
   app(input) {
     return {
       name,
-      removal: input?.stage === "prod" ? "retain" : "remove",
-      protect: ["prod"].includes(input?.stage),
+      // removal: input?.stage === "prod" ? "retain" : "remove",
+      // protect: ["prod"].includes(input?.stage),
       home: "aws",
       providers: {
         aws: {
